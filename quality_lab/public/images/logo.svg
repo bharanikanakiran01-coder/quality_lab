@@ -1,0 +1,14 @@
+<svg width="54" height="54" viewBox="0 0 54 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="g_quality_lab" x1="0" y1="0" x2="54" y2="54" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#14B8A6"/><stop offset="1" stop-color="#0F766E"/>
+  </linearGradient>
+</defs>
+<rect width="54" height="54" rx="15.4" fill="url(#g_quality_lab)"/>
+<rect x="0.5" y="0.5" width="53" height="53" rx="14.9" stroke="white" stroke-opacity="0.18"/>
+<g transform="translate(12 12) scale(1.25)" stroke="white" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2" />
+      <path d="M6.453 15h11.094" />
+      <path d="M8.5 2h7" />
+</g>
+</svg>

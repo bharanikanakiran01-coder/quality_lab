@@ -1,0 +1,23 @@
+{
+ "app": "quality_lab",
+ "creation": "2026-12-25 14:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Dock",
+ "idx": 0,
+ "items": [
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "flask-conical",
+   "link_to": "Quality Lab",
+   "link_type": "Sidebar",
+   "title": "Quality Lab"
+  }
+ ],
+ "modified": "2026-12-25 14:00:00.000000",
+ "modified_by": "Administrator",
+ "name": "quality_lab",
+ "owner": "Administrator",
+ "standard": 1,
+ "user": ""
+}

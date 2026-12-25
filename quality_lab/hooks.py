@@ -11,15 +11,14 @@ app_license = "mit"
 # required_apps = []
 
 # Each item in the list will be shown as an app in the apps page
-# add_to_apps_screen = [
-# 	{
-# 		"name": "quality_lab",
-# 		"logo": "/assets/quality_lab/logo.png",
-# 		"title": "Quality Lab",
-# 		"route": "/quality_lab",
-# 		"has_permission": "quality_lab.api.permission.has_app_permission",
-# 	}
-# ]
+add_to_apps_screen = [
+	{
+		"name": "quality_lab",
+		"logo": "/assets/quality_lab/images/logo.svg",
+		"title": "Quality Lab",
+		"route": "/desk/quality-lab",
+	}
+]
 
 # The dock, the rail down the left of the desk, is a document rather than a hook. Author it in
 # Manage Dock on a developer-mode site and press Export to App, and it is written to

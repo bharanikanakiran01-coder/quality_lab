@@ -1,0 +1,119 @@
+{
+ "app": "quality_lab",
+ "charts": [],
+ "content": "[{\"id\": \"qlh1\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Quality Lab</b></span>\", \"col\": 12}}, {\"id\": \"qls0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Samples\", \"col\": 3}}, {\"id\": \"qls1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Test Reports\", \"col\": 3}}, {\"id\": \"qls2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Test Templates\", \"col\": 3}}, {\"id\": \"qls3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Parameters\", \"col\": 3}}, {\"id\": \"qlsp\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"qlc0\", \"type\": \"card\", \"data\": {\"card_name\": \"Testing\", \"col\": 4}}, {\"id\": \"qlc1\", \"type\": \"card\", \"data\": {\"card_name\": \"Setup\", \"col\": 4}}]",
+ "creation": "2026-12-25 14:00:00.000000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "hide_custom": 0,
+ "icon": "flask-conical",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Quality Lab",
+ "link_type": "DocType",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Testing",
+   "link_count": 2,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "QL Sample",
+   "link_count": 0,
+   "link_to": "QL Sample",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "QL Test Report",
+   "link_count": 0,
+   "link_to": "QL Test Report",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Setup",
+   "link_count": 2,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "QL Test Template",
+   "link_count": 0,
+   "link_to": "QL Test Template",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "QL Parameter",
+   "link_count": 0,
+   "link_to": "QL Parameter",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-12-25 14:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Quality Lab",
+ "name": "Quality Lab",
+ "number_cards": [],
+ "owner": "Administrator",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 0.0,
+ "shortcuts": [
+  {
+   "color": "Blue",
+   "doc_view": "",
+   "label": "Samples",
+   "link_to": "QL Sample",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "",
+   "label": "Test Reports",
+   "link_to": "QL Test Report",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "",
+   "label": "Test Templates",
+   "link_to": "QL Test Template",
+   "type": "DocType"
+  },
+  {
+   "color": "Purple",
+   "doc_view": "",
+   "label": "Parameters",
+   "link_to": "QL Parameter",
+   "type": "DocType"
+  }
+ ],
+ "standard": 1,
+ "title": "Quality Lab",
+ "type": "Workspace"
+}
