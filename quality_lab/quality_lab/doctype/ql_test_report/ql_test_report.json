@@ -9,6 +9,7 @@
  "field_order": [
   "section_break_5mfe",
   "amended_from",
+  "company",
   "sample",
   "test_template",
   "test_date",
@@ -30,6 +31,13 @@
    "print_hide": 1,
    "read_only": 1,
    "search_index": 1
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "remember_last_selected_value": 1
   },
   {
    "fieldname": "sample",
@@ -75,7 +83,7 @@
  "is_submittable": 1,
  "link_display_mode": "Search",
  "links": [],
- "modified": "2026-12-24 21:16:01.610655",
+ "modified": "2026-12-25 19:20:00.000000",
  "modified_by": "Administrator",
  "module": "Quality Lab",
  "name": "QL Test Report",

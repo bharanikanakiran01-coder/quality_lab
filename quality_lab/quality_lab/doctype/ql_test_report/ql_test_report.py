@@ -4,6 +4,9 @@ from frappe.model.document import Document
 
 class QLTestReport(Document):
     def validate(self):
+        if not self.company:
+            self.company = frappe.defaults.get_user_default("Company")
+
         for row in self.readings:
             row.result = self.get_result(row)
 
