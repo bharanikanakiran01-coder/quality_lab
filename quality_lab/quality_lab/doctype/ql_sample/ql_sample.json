@@ -2,7 +2,7 @@
  "actions": [],
  "allow_bulk_edit": 1,
  "allow_rename": 1,
- "autoname": "format:QLS-{YYYY}-{#####}",
+ "autoname": "QLS-.YYYY.-.#####",
  "creation": "2026-12-24 18:53:23.830501",
  "doctype": "DocType",
  "engine": "InnoDB",
