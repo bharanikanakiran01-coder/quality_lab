@@ -63,3 +63,7 @@ typing-modules = ["frappe.types.DF"]
 quote-style = "double"
 indent-style = "tab"
 docstring-code-format = true
+
+# Frappe Cloud reads this to know which Frappe version the app works with
+[tool.bench.frappe-dependencies]
+frappe = ">=16.0.0,<17.0.0"
